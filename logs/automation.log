@@ -1,0 +1,56 @@
+2025-11-26 12:16:53.611 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting of Test Case****************
+2025-11-26 12:16:53.636 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click On Account****************
+2025-11-26 12:16:54.556 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click on Registration****************
+2025-11-26 12:16:55.674 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Enter Customer Details****************
+2025-11-26 12:16:58.741 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Validation of text****************
+2025-11-26 12:16:58.746 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Finish of Test Case****************
+2025-11-26 12:19:23.369 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting of Test Case****************
+2025-11-26 12:19:23.391 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click On Account****************
+2025-11-26 12:19:23.468 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click on Registration****************
+2025-11-26 12:19:24.096 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Enter Customer Details****************
+2025-11-26 12:19:25.695 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Validation of text****************
+2025-11-26 12:19:25.699 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Finish of Test Case****************
+2025-11-26 12:19:33.903 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting of Test Case****************
+2025-11-26 12:19:33.903 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click On Account****************
+2025-11-26 12:19:33.979 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click on Registration****************
+2025-11-26 12:19:35.502 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Enter Customer Details****************
+2025-11-26 12:19:36.634 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Validation of text****************
+2025-11-26 12:19:36.635 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Fail..........!
+2025-11-26 12:19:36.635 [main] DEBUG testCases.TC001_AccountRegistrationTest - Test Fail..........!
+2025-11-26 12:21:31.818 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting of Test Case****************
+2025-11-26 12:21:31.839 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click On Account****************
+2025-11-26 12:21:31.924 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click on Registration****************
+2025-11-26 12:21:33.581 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Enter Customer Details****************
+2025-11-26 12:21:35.166 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Validation of text****************
+2025-11-26 12:21:35.169 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Finish of Test Case****************
+2025-11-26 12:21:43.694 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting of Test Case****************
+2025-11-26 12:21:43.695 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click On Account****************
+2025-11-26 12:21:43.770 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click on Registration****************
+2025-11-26 12:21:45.056 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Enter Customer Details****************
+2025-11-26 12:21:45.704 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Validation of text****************
+2025-11-26 12:21:45.704 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Fail..........!
+2025-11-26 12:21:45.704 [main] DEBUG testCases.TC001_AccountRegistrationTest - Test Fail..........!
+2025-11-26 12:23:02.628 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting of Test Case****************
+2025-11-26 12:23:02.657 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click On Account****************
+2025-11-26 12:23:02.746 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click on Registration****************
+2025-11-26 12:23:04.390 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Enter Customer Details****************
+2025-11-26 12:23:05.913 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Validation of text****************
+2025-11-26 12:23:07.922 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Finish of Test Case****************
+2025-11-26 12:23:16.851 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting of Test Case****************
+2025-11-26 12:23:16.851 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click On Account****************
+2025-11-26 12:23:16.933 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click on Registration****************
+2025-11-26 12:23:18.609 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Enter Customer Details****************
+2025-11-26 12:23:20.495 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Validation of text****************
+2025-11-26 12:23:22.496 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Finish of Test Case****************
+2025-11-26 12:49:04.529 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting of Test Case****************
+2025-11-26 12:49:04.560 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click On Account****************
+2025-11-26 12:49:04.648 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click on Registration****************
+2025-11-26 12:49:06.105 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Enter Customer Details****************
+2025-11-26 12:49:07.838 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Validation of text****************
+2025-11-26 12:49:09.848 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Finish of Test Case****************
+2025-11-27 11:06:23.093 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting of Test Case****************
+2025-11-27 11:06:23.466 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click On Account****************
+2025-11-27 11:06:24.082 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Click on Registration****************
+2025-11-27 11:06:25.658 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Enter Customer Details****************
+2025-11-27 11:07:21.773 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Validation of text****************
+2025-11-27 11:07:23.819 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Finish of Test Case****************
